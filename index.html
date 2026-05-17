@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Hafiz Book Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <header>
+    <div class="logo">AL HAFIZ BOOK SHOP</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#categories">Categories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero" id="home">
+    <h1>Sindh Board Books</h1>
+    <p>Online Educational Book Store</p>
+
+    <a href="#books">
+      <button>Shop Now</button>
+    </a>
+  </section>
+
+  
+  <section class="books-section" id="books">
+
+    <h1 class="title">Our Books</h1>
+
+    <div class="books">
+
+      <div class="book-card">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400">
+        <h2>Biology Book</h2>
+        <p>Rs 600</p>
+        <button onclick="buyBook('Biology Book')">Buy Now</button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=400">
+        <h2>English Book</h2>
+        <p>Rs 450</p>
+        <button onclick="buyBook('English Book')">Buy Now</button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400">
+        <h2>Computer Book</h2>
+        <p>Rs 800</p>
+        <button onclick="buyBook('Computer Book')">Buy Now</button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400">
+        <h2>Urdu Book</h2>
+        <p>Rs 350</p>
+        <button onclick="buyBook('Urdu Book')">Buy Now</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="categories" id="categories">
+
+    <h1 class="title">Categories</h1>
+
+    <div class="cat-box">
+      <button>Science</button>
+      <button>Computer</button>
+      <button>English</button>
+      <button>Urdu</button>
+    </div>
+
+  </section>
+
+
+  <section class="contact" id="contact">
+
+    <h1 class="title">Contact Us</h1>
+
+    <form>
+      <input type="text" placeholder="Enter Name">
+      <input type="email" placeholder="Enter Email">
+      <textarea placeholder="Message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+  </section>
+
+
+  <footer>
+    <p>© 2026 Al Hafiz Book Shop | Karachi</p>
+  </footer>
+
+  <script>
+    function buyBook(bookName){
+      alert(bookName + " Added Successfully!");
+    }
+  </script>
+
+</body>
+</html>
